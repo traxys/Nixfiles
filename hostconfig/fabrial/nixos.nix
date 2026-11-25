@@ -5,6 +5,7 @@
 
   security.pki.certificateFiles = [
     ./zscaler.crt
+    ./alstom.crt
   ];
 
   virtualisation.podman = {
