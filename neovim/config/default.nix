@@ -193,7 +193,47 @@
         options.desc = "AI assistant";
       };
     })
+    ++ (lib.nixvim.keymaps.mkKeymaps { } (nm {
+      "A".action = "g$a";
+      "I".action = "g^i";
+    }))
     ++ [
+      {
+        key = "<up>";
+        mode = [ "i" ];
+        action = "<c-\\><c-o>g<up>";
+      }
+      {
+        key = "<down>";
+        mode = [ "i" ];
+        action = "<c-\\><c-o>g<down>";
+      }
+      {
+        key = "<up>";
+        mode = [
+          "n"
+          "v"
+        ];
+        action = lib.nixvim.mkRaw ''
+          function()
+            return vim.v.count > 0 and "<up>" or "g<up>"
+          end
+        '';
+        options.expr = true;
+      }
+      {
+        key = "<down>";
+        mode = [
+          "n"
+          "v"
+        ];
+        action = lib.nixvim.mkRaw ''
+          function()
+            return vim.v.count > 0 and "<down>" or "g<down>"
+          end
+        '';
+        options.expr = true;
+      }
       {
         key = "<leader>rn";
         mode = [ "n" ];
