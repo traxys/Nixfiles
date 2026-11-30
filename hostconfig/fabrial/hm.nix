@@ -146,7 +146,28 @@ in
       };
   };
 
-  programs.nixvim = { lib, ... }: { traxys.vvk.enable = lib.mkForce false; };
+  programs.nixvim = { lib, ... }: {
+    traxys.vvk.enable = lib.mkForce false;
+
+    plugins.codecompanion = {
+      enable = true;
+
+      settings = {
+        interactions = {
+          chat = {
+            adapter = "copilot";
+          };
+          inline = {
+            adapter = "copilot";
+          };
+        };
+      };
+    };
+
+    extraPackages = with pkgs; [
+      sqlite
+    ];
+  };
 
   traxys.wm = "niri";
 }
