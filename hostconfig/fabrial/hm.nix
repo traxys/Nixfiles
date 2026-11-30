@@ -26,6 +26,11 @@ in
     xauth
     xinit
     xclip
+    bindfs
+    virt-manager
+    dotenvx
+    pixi
+    crun
   ];
 
   programs.git = {
