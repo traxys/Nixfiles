@@ -8,6 +8,16 @@
     ./alstom.crt
   ];
 
+  fileSystems."/home/boyerq" = {
+    device = "/home/btrfs";
+    fsType = "btrfs";
+    options = [
+      "loop"
+      "compress-force=zstd"
+    ];
+    noCheck = true;
+  };
+
   virtualisation.podman = {
     enable = true;
     dockerCompat = true;
