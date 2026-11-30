@@ -78,6 +78,7 @@
       jaq
       nerd-fonts.hack
       dejavu_fonts
+      dua
 
       # Useful for pandoc to latex
       (texliveMedium.withPackages (
