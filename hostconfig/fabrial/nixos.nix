@@ -3,6 +3,8 @@
   wsl.enable = true;
   wsl.defaultUser = "boyerq";
 
+  boot.kernelModules = [ "vhci_hcd" ];
+
   security.pki.certificateFiles = [
     ./zscaler.crt
     ./alstom.crt
