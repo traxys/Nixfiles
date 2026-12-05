@@ -27,6 +27,7 @@
     hyphen
     # libreoffice
     onlyoffice-desktopeditors
+    xournalpp
 
     # Misc
     loupe
