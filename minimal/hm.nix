@@ -79,6 +79,7 @@
       nerd-fonts.hack
       dejavu_fonts
       dua
+      mediainfo
 
       # Useful for pandoc to latex
       (texliveMedium.withPackages (
