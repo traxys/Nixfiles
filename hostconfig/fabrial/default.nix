@@ -27,5 +27,9 @@
       gui
       wm
     ];
+
+    unfreePackages = [
+      "github-copilot-cli"
+    ];
   };
 }

@@ -31,6 +31,13 @@ in
     dotenvx
     pixi
     crun
+    asciidoctor-with-extensions
+    watchexec
+    github-copilot-cli
+    gh
+    parted
+    libguestfs-with-appliance
+    cdrkit
   ];
 
   programs.git = {
