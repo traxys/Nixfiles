@@ -176,5 +176,12 @@ in
     ];
   };
 
+  programs.fish.shellInit = ''
+    bind ctrl-E end-of-line
+    bind ctrl-A beginning-of-line
+    bind ctrl-C clear-commandline
+    bind ctrl-R history-pager
+  '';
+
   traxys.wm = "niri";
 }
