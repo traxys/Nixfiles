@@ -29,9 +29,9 @@ in
       recorder = {
         db_url = "postgresql://hass@100.64.0.1/meylanctrl";
       };
-      #automation = "!include /var/lib/hass/automations.yaml";
-      #script = "!include /var/lib/hass/scripts.yaml";
-      #scene = "!include /var/lib/hass/scenes.yaml";
+      automation = "!include /var/lib/hass/automations.yaml";
+      script = "!include /var/lib/hass/scripts.yaml";
+      scene = "!include /var/lib/hass/scenes.yaml";
       homeassistant = {
         name = "Meylan";
 
