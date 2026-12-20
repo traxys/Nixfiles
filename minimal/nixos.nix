@@ -27,6 +27,8 @@
 
   programs.nix-ld.enable = true;
 
+  programs.compsize.enable = true;
+
   users.users."${config.extraInfo.username}" = {
     isNormalUser = true;
     home = "/home/${config.extraInfo.username}";
