@@ -477,11 +477,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797414674,
-        "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
+        "lastModified": 1797701612,
+        "narHash": "sha256-vsrt3LMW0FZYh1oYJD2IWq3IHsS3ec9Js1DhaBrWd3U=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
+        "rev": "3c830b3ed879d0919da958ec9f3e30ab54e736bc",
         "type": "github"
       },
       "original": {
@@ -1020,11 +1020,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797479851,
-        "narHash": "sha256-WxQqawv1izGMi0lyIfLq/+siSynPmP8s6yaB5VqXN44=",
+        "lastModified": 1797701378,
+        "narHash": "sha256-uRSiE9Wiq96ihHJLEFt1CU5c9S8p/WbVr0NeP2k/U6g=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "eb5fdb2fbfef43e19ff10a534484e714e583844b",
+        "rev": "98966b3fbdb0e6938da824a3e90a8423441900a7",
         "type": "github"
       },
       "original": {
@@ -1041,11 +1041,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797540917,
-        "narHash": "sha256-RdslTs7iZvb6AP3rhflzD91WyQWVl7sTaVscqzdj7nI=",
+        "lastModified": 1797724804,
+        "narHash": "sha256-+HL+7MnZ4vGdtbpY+j2ekLkVs5lW7EjeLcO3n2XSSBA=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "37c3baa6536860fcb2522d0256e908e33741889c",
+        "rev": "e5a1f931eb6f5d21f7a6f99c7dd1806bb1e934b2",
         "type": "github"
       },
       "original": {
@@ -1249,11 +1249,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797495327,
-        "narHash": "sha256-iaVY4RPGul5aSYu0UtdPH+7OBt6kWplOWlSSPeeyqc0=",
+        "lastModified": 1797666009,
+        "narHash": "sha256-gPhZtT84P9Pfr4iiGoQPn3jgxgXrdl/mejqc9wBjgiU=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "d7247da512f137bc56f529511a0fea50ec0b37b3",
+        "rev": "de366177c8e99842f0abb5cc74fcff8dadda5e9e",
         "type": "github"
       },
       "original": {
@@ -1265,11 +1265,11 @@
     "simulationcraft": {
       "flake": false,
       "locked": {
-        "lastModified": 1797541058,
-        "narHash": "sha256-OipE9Hy9tZtivKM2MN3/9pdgb1UXNynJgaiU/LdskfY=",
+        "lastModified": 1797707402,
+        "narHash": "sha256-q6DHAJdlD+PV2Zot9mWayVFUZP8ySrwVwKAYS878hyw=",
         "owner": "simulationcraft",
         "repo": "simc",
-        "rev": "793656a000cc8b0fdcb2d974cddf1d0f86212d8d",
+        "rev": "75d9aed5cea43212684dc3a05ee7f008ae2c40b7",
         "type": "github"
       },
       "original": {
