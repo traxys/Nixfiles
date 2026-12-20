@@ -9,7 +9,6 @@
   imports = [ extraInfo ];
 
   boot.kernelPackages = lib.mkDefault pkgs.linuxPackages;
-  boot.plymouth.enable = true;
   boot.initrd = {
     services.lvm.enable = true;
     supportedFilesystems = [ "btrfs" ];
@@ -17,6 +16,14 @@
       emergencyAccess = false;
     };
   };
+
+  fonts.packages = [ pkgs.nerd-fonts.hack ];
+  services.kmscon = {
+    enable = true;
+    useXkbConfig = true;
+    config.font-name = "Hack Nerd Font Mono";
+  };
+  services.bootvine.enable = true;
 
   programs.nix-ld.enable = true;
 
